@@ -3,6 +3,7 @@
 namespace App\Providers;
 
 use Illuminate\Support\ServiceProvider;
+use Illuminate\Support\Facades\URL;
 use App\Models\ScheduleException;
 use Illuminate\Support\Facades\Route;
 
@@ -21,6 +22,10 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        Route::model('exception', ScheduleException::class);
+        if (app()->isProduction()) {
+            URL::forceScheme('https');
+        }
+
+        Route::model('exception', \App\Models\ScheduleException::class);
     }
 }
