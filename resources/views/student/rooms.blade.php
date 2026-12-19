@@ -78,9 +78,5 @@
         <p class="text-xs text-gray-400 text-center">
             Status berdasarkan jadwal resmi. Kegiatan dadakan yang tidak dicatat admin tidak terdeteksi.
         </p>
-
-        <p class="text-xs text-gray-400 text-center">
-            Status berdasarkan jadwal resmi. Kegiatan dadakan yang tidak dicatat admin tidak terdeteksi.
-        </p>
     </div>
 </x-app-layout>
